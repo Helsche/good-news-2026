@@ -1,6 +1,6 @@
 # 27 good news stories for 2027
 
-What went right in 2026: 27 stories about nature, climate, equality and society, plus four curious finds and a few ideas for 2027. Every story links to its sources.
+What went right in 2026: 27 stories about nature, climate, equality and society, plus five curious facts and a few ideas for 2027. Every story links to its sources.
 
 - **English:** https://helsche.github.io/good-news-2026/en.html
 - **Deutsch:** https://helsche.github.io/good-news-2026/
@@ -20,8 +20,8 @@ Made with Helga’s brain and the help of AI: Claude, Perplexity and Gemini.
 
 ## Credits
 
-- Map data: [Natural Earth](https://www.naturalearthdata.com/) (public domain), shown in an equal-area projection (Equal Earth)
+- Map: watercolour style generated for this page, equal-area projection (Equal Earth), map data from [Natural Earth](https://www.naturalearthdata.com/) (public domain)
 - Icons: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, MIT licence
-- Fonts: Oswald and Open Sans, SIL Open Font License 1.1
+- Fonts: Marcellus and Barlow, SIL Open Font License 1.1
 
 Found a mistake, or is a good news story missing? Please let me know under “Issues” above.
