@@ -15,8 +15,8 @@ Made with Helga’s brain and the help of AI: Claude, Perplexity and Gemini.
 | --- | --- |
 | `index.html` | German page |
 | `en.html` | English page |
-| `vorschau-de.png` | Preview image for shared links, German |
-| `vorschau-en.png` | Preview image for shared links, English |
+| `vorschau-de.jpg` | Preview image for shared links, German |
+| `vorschau-en.jpg` | Preview image for shared links, English |
 
 ## Credits
 
