@@ -5,9 +5,9 @@ What went right in 2026: 27 stories about nature, climate, equality and society,
 - **English:** https://helsche.github.io/good-news-2026/en.html
 - **Deutsch:** https://helsche.github.io/good-news-2026/
 
-Compiled privately by Helga, not a WWF publication. As of 29 December 2026.
+Compiled privately by Helga, not a WWF publication. As of 30 December 2026.
 
-Made with Helga’s brain and the help of AI: Claude, Perplexity and Gemini.
+Made with Helga’s brain and the help of AI: Claude, Perplexity and Gemini. Thanks to Andreas and Madl for their feedback!
 
 ## Files
 
